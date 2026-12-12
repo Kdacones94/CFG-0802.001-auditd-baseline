@@ -1,0 +1,22 @@
+{
+  "id": "CFG-0802.001",
+  "name": "auditd-baseline",
+  "submodule_dir": "submodules/CFG-0802.001-auditd-baseline",
+  "repository": "https://github.com/Kdacones94/CFG-0802.001-auditd-baseline.git",
+  "superproject": "https://github.com/Kdacones94/Debian-Systemd-Example-Services.git",
+  "category": "Logs & Telemetry",
+  "action": "Configure",
+  "subsystem": "08",
+  "task": "02",
+  "variant": "001",
+  "dependencies": [
+    "auditd",
+    "audispd-plugins",
+    "coreutils",
+    "gawk",
+    "systemd"
+  ],
+  "os": "Debian 13 (Trixie)",
+  "version": "1.0.0",
+  "safe_dry_run": true
+}

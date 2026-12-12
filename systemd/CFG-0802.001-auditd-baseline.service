@@ -1,0 +1,22 @@
+[Unit]
+Description=CFG-0802.001 Deploys and validates baseline auditd rules monitoring identity files and privileged execve.
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+SyslogIdentifier=CFG-0802.001
+EnvironmentFile=-/etc/default/CFG-0802.001-auditd-baseline
+ExecStart=/usr/local/sbin/CFG-0802.001-auditd-baseline.sh
+User=root
+Group=root
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/etc/audit/rules.d /var/log/CFG-0802.001 /var/lib/CFG-0802.001
+NoNewPrivileges=true
+LockPersonality=true
+RestrictRealtime=true
+
+[Install]
+WantedBy=multi-user.target

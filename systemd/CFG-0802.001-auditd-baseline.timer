@@ -1,0 +1,10 @@
+[Unit]
+Description=Timer for CFG-0802.001-auditd-baseline
+
+[Timer]
+OnCalendar=*-*-* 00/6:00:00
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target
