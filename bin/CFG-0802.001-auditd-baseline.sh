@@ -7,12 +7,13 @@
 # Description: Deploys and validates baseline auditd rules monitoring identity files and privileged execve.
 # Safe-DryRun: Yes (--dry-run supported)
 
-set -euo pipefail
+set -Eeuo pipefail
 IFS=$'\n\t'
 
 # --- Readonly Variables ---
 readonly SCRIPT_ID="CFG-0802.001"
 readonly ENV_FILE="/etc/default/CFG-0802.001-auditd-baseline"
+# shellcheck disable=SC2034 # Metadata constant retained for package inventory
 readonly REQUIRED_PACKAGES=(auditd audispd-plugins coreutils gawk systemd)
 
 # --- Global Variables ---
